@@ -1,6 +1,8 @@
 # Last Words at One Percent 2
 
-[![owner-qualified](https://img.shields.io/badge/owner--qualified-Nugroho281%2Flast-words-one-percent-2-brightgreen)](https://github.com/Nugroho281/last-words-one-percent-2)
+[![make.fun · u-jackxyz72-last-words-at-one-percent-e9892506](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
+[![rank](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/Nugroho281/last-words-one-percent-2/rank.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
+[![reward](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/Nugroho281/last-words-one-percent-2/reward.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
 
 Entry for the make.fun bounty **Last Words at One Percent**
 (`u-jackxyz72-last-words-at-one-percent-e9892506`): the single line a phone
